@@ -21,8 +21,8 @@ def find_hash():
 if __name__ == "__main__":
     passed = find_hash()
     if passed:
-        print("Test PASSED ✅")
+        print("Test PASSED")
         sys.exit(0)
     else:
-        print("Test FAILED ❌")
+        print("Test FAILED")
         sys.exit(1)
